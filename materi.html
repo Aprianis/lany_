@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Materi Pembelajaran - SMKN Bantarkalong</title>
+  
+  <!-- Bootstrap & Icon -->
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      font-family: "Poppins", sans-serif;
+      padding-top: 80px;
+      color: #fff;
+      background: linear-gradient(to right, rgba(0, 56, 101, 0.85), rgba(0, 132, 255, 0.85)),
+                  url('https://images.unsplash.com/photo-1600195077909-3be527b85e3a?auto=format&fit=crop&w=1600&q=80') no-repeat center center fixed;
+      background-size: cover;
+      backdrop-filter: blur(3px);
+    }
+
+    /* Navbar */
+    .navbar {
+      background: rgba(0, 56, 101, 0.9) !important;
+      border: none;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.3);
+    }
+
+    .navbar-brand {
+      color: #fff !important;
+      font-weight: 700;
+      letter-spacing: 1px;
+    }
+
+    .navbar-nav li a {
+      color: #fff !important;
+      font-weight: 500;
+      transition: all 0.3s;
+    }
+
+    .navbar-nav li a:hover {
+      background-color: #007bff !important;
+      color: #fff !important;
+      border-radius: 5px;
+    }
+
+    /* Judul */
+    h2 {
+      text-align: center;
+      font-weight: 700;
+      text-transform: uppercase;
+      color: #fff;
+      margin-bottom: 30px;
+      text-shadow: 2px 2px 10px rgba(0,0,0,0.6);
+    }
+
+    /* Tabel */
+    .table {
+      background-color: rgba(255, 255, 255, 0.95);
+      border-radius: 12px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.4);
+      overflow: hidden;
+    }
+
+    thead {
+      background-color: #007bff;
+      color: #fff;
+    }
+
+    th {
+      text-align: center;
+      font-weight: 600;
+    }
+
+    td {
+      text-align: center;
+      color: #333;
+      vertical-align: middle !important;
+    }
+
+    tr:hover {
+      background-color: rgba(0, 123, 255, 0.1);
+      transition: 0.3s;
+    }
+
+    .icon-subject {
+      margin-right: 8px;
+    }
+
+    /* Tombol */
+    .btn-view, .btn-download {
+      border: none;
+      border-radius: 20px;
+      padding: 6px 15px;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+
+    .btn-view {
+      background-color: #007bff;
+      color: #fff;
+    }
+
+    .btn-view:hover {
+      background-color: #0056b3;
+    }
+
+    .btn-download {
+      background-color: #28a745;
+      color: #fff;
+    }
+
+    .btn-download:hover {
+      background-color: #1e7e34;
+    }
+
+    footer {
+      background-color: rgba(0, 56, 101, 0.9);
+      text-align: center;
+      padding: 20px 0;
+      color: #fff;
+      font-weight: 500;
+      margin-top: 60px;
+      border-top: 3px solid #007bff;
+    }
+
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-inverse navbar-fixed-top">
+    <div class="container">
+      <div class="navbar-header">
+        <a class="navbar-brand" href="index.html"><i class="fa-solid fa-school"></i> SMKN Bantarkalong</a>
+      </div>
+      <ul class="nav navbar-nav navbar-right">
+        <li><a href="index.html"><i class="fa-solid fa-house"></i> Beranda</a></li>
+        <li><a href="profil.html"><i class="fa-solid fa-user"></i> Profil</a></li>
+        <li><a href="jurusan.html"><i class="fa-solid fa-graduation-cap"></i> Jurusan</a></li>
+        <li class="active"><a href="materi.html"><i class="fa-solid fa-book"></i> Materi</a></li>
+        <li><a href="kontak.html"><i class="fa-solid fa-envelope"></i> Kontak</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Konten -->
+  <div class="container">
+    <h2>Materi Pembelajaran SMK Negeri Bantarkalong</h2>
+
+    <div class="table-responsive">
+      <table class="table table-hover">
+        <thead>
+          <tr>
+            <th>No</th>
+            <th>Mata Pelajaran</th>
+            <th>Jurusan</th>
+            <th>Kelas</th>
+            <th>Aksi</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>1</td>
+            <td><i class="fa-solid fa-code icon-subject text-primary"></i>Pemrograman Dasar</td>
+            <td>PPLG</td>
+            <td>X</td>
+            <td>
+              <button class="btn-view"><i class="fa-solid fa-eye"></i> Lihat</button>
+              <button class="btn-download"><i class="fa-solid fa-download"></i> Download</button>
+            </td>
+          </tr>
+
+          <tr>
+            <td>2</td>
+            <td><i class="fa-solid fa-laptop-code icon-subject text-info"></i>Pemrograman Web</td>
+            <td>PPLG</td>
+            <td>XII</td>
+            <td>
+              <button class="btn-view"><i class="fa-solid fa-eye"></i> Lihat</button>
+              <button class="btn-download"><i class="fa-solid fa-download"></i> Download</button>
+            </td>
+          </tr>
+
+          <tr>
+            <td>3</td>
+            <td><i class="fa-solid fa-network-wired icon-subject text-warning"></i>Jaringan Komputer</td>
+            <td>TJKT</td>
+            <td>XIII</td>
+            <td>
+              <button class="btn-view"><i class="fa-solid fa-eye"></i> Lihat</button>
+              <button class="btn-download"><i class="fa-solid fa-download"></i> Download</button>
+            </td>
+          </tr>
+
+          <tr>
+            <td>4</td>
+            <td><i class="fa-solid fa-car icon-subject text-danger"></i>Perawatan Kendaraan Ringan</td>
+            <td>TKR</td>
+            <td>XII</td>
+            <td>
+              <button class="btn-view"><i class="fa-solid fa-eye"></i> Lihat</button>
+              <button class="btn-download"><i class="fa-solid fa-download"></i> Download</button>
+            </td>
+          </tr>
+
+          <tr>
+            <td>5</td>
+            <td><i class="fa-solid fa-motorcycle icon-subject text-success"></i>Teknologi Sepeda Motor</td>
+            <td>TBSM</td>
+            <td>X</td>
+            <td>
+              <button class="btn-view"><i class="fa-solid fa-eye"></i> Lihat</button>
+              <button class="btn-download"><i class="fa-solid fa-download"></i> Download</button>
+            </td>
+          </tr>
+
+          <tr>
+            <td>6</td>
+            <td><i class="fa-solid fa-pills icon-subject text-pink"></i>Farmakologi Dasar</td>
+            <td>Teknologi Farmasi</td>
+            <td>XIII</td>
+            <td>
+              <button class="btn-view"><i class="fa-solid fa-eye"></i> Lihat</button>
+              <button class="btn-download"><i class="fa-solid fa-download"></i> Download</button>
+            </td>
+          </tr>
+
+          <tr>
+            <td>7</td>
+            <td><i class="fa-solid fa-microchip icon-subject text-info"></i>Rangkaian Elektronika</td>
+            <td>Teknik Elektronika</td>
+            <td>XII</td>
+            <td>
+              <button class="btn-view"><i class="fa-solid fa-eye"></i> Lihat</button>
+              <button class="btn-download"><i class="fa-solid fa-download"></i> Download</button>
+            </td>
+          </tr>
+
+          <tr>
+            <td>8</td>
+            <td><i class="fa-solid fa-briefcase icon-subject text-warning"></i>Administrasi Umum</td>
+            <td>MPLB</td>
+            <td>X</td>
+            <td>
+              <button class="btn-view"><i class="fa-solid fa-eye"></i> Lihat</button>
+              <button class="btn-download"><i class="fa-solid fa-download"></i> Download</button>
+            </td>
+          </tr>
+
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 SMK Negeri Bantarkalong Tasikmalaya | Portal Materi Pembelajaran</p>
+  </footer>
+
+</body>
+</html>

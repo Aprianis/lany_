@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Profil Sekolah - SMK Negeri Bantarkalong</title>
+
+  <!-- Bootstrap 3 -->
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: url('https://img.freepik.com/free-photo/blurred-education-background-with-graduation-cap_23-2148721309.jpg?size=1200&ext=jpg') no-repeat center center fixed;
+      background-size: cover;
+      color: #333;
+      padding-top: 70px;
+    }
+
+    /* Overlay lembut */
+    .bg-overlay {
+      position: fixed;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background: rgba(255, 255, 255, 0.9);
+      z-index: -1;
+    }
+
+    /* Navbar */
+    .navbar {
+      background: linear-gradient(90deg, #007bff, #004a99) !important;
+      border: none;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    }
+
+    .navbar-brand {
+      color: #fff !important;
+      font-weight: 700;
+      letter-spacing: 1px;
+    }
+
+    .navbar-nav li a {
+      color: #fff !important;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+
+    .navbar-nav li a:hover {
+      background: #ffd700;
+      color: #004a99 !important;
+      border-radius: 8px;
+      transform: scale(1.1);
+    }
+
+    /* Header */
+    .header-image {
+      position: relative;
+      background: url('https://smknegeribantarkalong.sch.id/wp-content/uploads/2023/02/IMG_8715-scaled.jpg') center/cover fixed;
+      height: 450px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: white;
+    }
+
+    .header-overlay {
+      position: absolute;
+      top:0; left:0;
+      width:100%; height:100%;
+      background: linear-gradient(to bottom right, rgba(0,74,153,0.7), rgba(0,115,230,0.5));
+    }
+
+    .header-content {
+      position: relative;
+      z-index: 2;
+    }
+
+    .header-content h1 {
+      font-size: 48px;
+      font-weight: 700;
+      text-shadow: 2px 2px 10px rgba(0,0,0,0.7);
+    }
+
+    .header-content p {
+      font-size: 20px;
+      margin-top: 10px;
+      color: #f0f0f0;
+    }
+
+    /* Profil Section */
+    .profil-section {
+      padding: 60px 15px;
+    }
+
+    .profil-box {
+      background: rgba(255,255,255,0.95);
+      border-radius: 20px;
+      padding: 35px;
+      margin-top: 30px;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+      transition: all 0.4s ease;
+    }
+
+    .profil-box:hover {
+      transform: translateY(-10px) scale(1.02);
+      box-shadow: 0 12px 35px rgba(0,0,0,0.25);
+    }
+
+    .profil-box h3 {
+      color: #004a99;
+      font-weight: 700;
+      margin-bottom: 15px;
+    }
+
+    .profil-box p {
+      text-align: justify;
+      line-height: 1.8;
+      font-size: 16px;
+    }
+
+    /* Info grid lucu */
+    .info-grid {
+      margin-top: 50px;
+    }
+
+    .info-item {
+      text-align: center;
+      background: #e6f0ff;
+      border-radius: 15px;
+      padding: 25px;
+      transition: all 0.3s ease;
+      cursor: pointer;
+    }
+
+    .info-item:hover {
+      background: #cce0ff;
+      transform: translateY(-8px) rotate(-2deg);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    }
+
+    .info-item i {
+      font-size: 50px;
+      color: #004a99;
+      margin-bottom: 15px;
+    }
+
+    .info-item h4 {
+      color: #004a99;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+
+    .info-item p {
+      color: #333;
+      font-size: 15px;
+    }
+
+    /* Footer */
+    footer {
+      background: linear-gradient(90deg, #004a99, #007bff);
+      color: white;
+      text-align: center;
+      padding: 25px;
+      margin-top: 50px;
+      box-shadow: 0 -2px 15px rgba(0,0,0,0.2);
+    }
+
+    footer p { margin: 0; }
+  </style>
+</head>
+<body>
+
+<div class="bg-overlay"></div>
+
+<!-- Navbar -->
+<nav class="navbar navbar-inverse navbar-fixed-top">
+  <div class="container">
+    <div class="navbar-header">
+      <a class="navbar-brand" href="index.html"><i class="fas fa-school"></i> SMKN Bantarkalong</a>
+      <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#myNavbar">
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>                        
+      </button>
+    </div>
+    <div class="collapse navbar-collapse" id="myNavbar">
+      <ul class="nav navbar-nav navbar-right">
+        <li><a href="index.html"><i class="fas fa-house"></i> Beranda</a></li>
+        <li class="active"><a href="profil.html"><i class="fas fa-user-graduate"></i> Profil</a></li>
+        <li><a href="jurusan.html"><i class="fas fa-graduation-cap"></i> Jurusan</a></li>
+        <li><a href="materi.html"><i class="fas fa-book-open"></i> Materi</a></li>
+        <li><a href="kontak.html"><i class="fas fa-envelope-open-text"></i> Kontak</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Header -->
+<div class="header-image">
+  <div class="header-overlay"></div>
+  <div class="header-content">
+    <h1>Profil SMK Negeri Bantarkalong</h1>
+    <p>Membentuk Lulusan Berkarakter, Profesional, dan Siap Kerja</p>
+  </div>
+</div>
+
+<!-- Profil Section -->
+<div class="container profil-section">
+  <h2 class="text-center" style="color:#004a99; font-weight:700;">Tentang Sekolah</h2>
+
+  <div class="profil-box">
+    <p><strong>SMK Negeri Bantarkalong</strong> merupakan lembaga pendidikan menengah kejuruan negeri di bawah naungan <strong>Kementerian Pendidikan dan Kebudayaan</strong> yang berlokasi di <strong>Jalan Pemuda 2, Desa Hegarwangi, Kecamatan Bantarkalong, Kabupaten Tasikmalaya, Jawa Barat</strong>.</p>
+
+    <p>Dengan <strong>NPSN 20210711</strong>, sekolah ini telah terakreditasi <strong>A</strong> sejak 2019 berdasarkan <em>Surat Keputusan No. 032/BAN-SM/SK/2019</em>.</p>
+
+    <p>SMKN Bantarkalong melaksanakan full day school, dilengkapi fasilitas modern seperti internet, listrik PLN, laboratorium, bengkel, dan layanan komunikasi (telepon, fax, email: <strong>smknegeribantarkalong@gmail.com</strong>).</p>
+
+    <p>Informasi lebih lanjut dapat diakses di <a href="http://www.smknegeribantarkalong.sch.id" target="_blank">www.smknegeribantarkalong.sch.id</a>.</p>
+
+    <p>Dengan tenaga pendidik profesional dan fasilitas lengkap, sekolah berkomitmen mencetak lulusan siap kerja dan berkarakter.</p>
+  </div>
+
+  <!-- Info Grid -->
+  <div class="row info-grid">
+    <div class="col-md-4">
+      <div class="info-item">
+        <i class="fas fa-award"></i>
+        <h4>Akreditasi A</h4>
+        <p>Terakreditasi Unggul oleh BAN-SM sejak 2019.</p>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="info-item">
+        <i class="fas fa-map-marker-alt"></i>
+        <h4>Lokasi Strategis</h4>
+        <p>Berlokasi di pusat Kecamatan Bantarkalong, Tasikmalaya.</p>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="info-item">
+        <i class="fas fa-cogs"></i>
+        <h4>Fasilitas Lengkap</h4>
+        <p>Laboratorium, bengkel, internet, dan area pembelajaran modern.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Footer -->
+<footer>
+  <p>&copy; 2025 SMK Negeri Bantarkalong Tasikmalaya</p>
+</footer>
+
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+<script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+
+</body>
+</html>
